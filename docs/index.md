@@ -9,9 +9,11 @@ badge: "빈 학술 보고서 틀"
 ---
 
 ### 초록
-추후 작성 예정. 연구목적 → 자료와 분석 설계 → 핵심 수치 → 해석 및 적용 범위를 한 문단으로 작성. 분석 전에 예상 결과를 실제 결과처럼 기입하지말 것.
+## 초록
 
-**주제어:** 야간광량, NO2, 자치구, 용도지역
+본 연구는 코로나19 사회적 거리두기 조치가 시행된 2020년 3~5월을 대상으로 서울시 25개 자치구의 야간광량과 이산화질소(NO₂) 대류권 기둥농도 변화를 2019년 동기와 비교하고, 두 지표의 변화 관계가 자치구별 용도지역 특성에 따라 어떻게 나타나는지 분석한다. 이를 위해 Suomi-NPP 위성의 VIIRS 야간광량 자료와 Sentinel-5P 위성의 TROPOMI NO₂ 자료를 활용하여 자치구별 월평균 및 봄철 평균값을 산출하고, 전년 동기 대비 변화율을 계산하였다. 또한 입지계수(LQ)를 이용해 자치구를 주거·상업·공업·녹지 유형으로 구분하고, 유형별 변화율과 두 지표 간 상관관계를 비교하였다. 분석 결과, 2020년 봄철 야간광량은 25개 자치구 중 14개 구에서 감소하였으며, NO₂ 기둥농도는 강서구를 제외한 24개 구에서 감소하였다. 용도지역 유형별 평균 야간광량 변화율은 상업지역 −3.14%, 주거지역 −0.22%, 공업지역 −0.22%, 녹지지역 +1.91%로 나타났으며, NO₂ 기둥농도 변화율은 각각 −11.93%, −9.96%, −8.73%, −14.30%로 나타났다. 전체 자치구를 대상으로 산출한 두 지표의 변화율 간 피어슨 상관계수는 −0.589로 음의 상관관계가 관측되었다. 다만 자치구별 NO₂ 자료의 집계 결과와 중복 여부에 대한 추가 검증이 필요하며, 본 연구는 위성 관측자료에 기반한 두 지표의 공간적 연관성을 탐색하는 데 의의가 있다. 따라서 분석 결과를 사회적 거리두기에 따른 인과적 변화나 지표면의 실제 NO₂ 농도 변화로 직접 해석하기보다는, 도시 기능과 지역별 환경 조건을 함께 고려한 보조적 도시활동·대기환경 모니터링의 가능성을 살펴보는 기초자료로 활용할 수 있다.
+
+**주제어:** 위성자료, 야간광량, NO₂, 자치구, 용도지역
 
 ## 1. 연구 배경 {#background}
 대기 중 질소산화물(NOx)은 자동차 내연기관과 산업시설 등 화석연료 연소 과정에서 주로 배출되며, 이 가운데 주요 구성 물질인 NO₂(이산화질소)는 대기 중 오존 생성과 2차 에어로졸 형성에 관여한다. 또한 교통량과 산업시설의 분포, 에너지 소비 및 배출 활동의 차이에 따라 NO₂ 농도가 공간적으로 다르게 나타나므로 도시 대기질의 특성과 변화를 파악하는 데 중요한 지표로 활용된다. 다만 NO₂의 대기 중 수명은 일사량과 광화학 반응, 대기 경계층의 상태 등에 영향을 받으므로 계절에 따른 농도 변화가 뚜렷하게 나타날 수 있다. 일반적으로 겨울철에는 광화학적 제거가 상대적으로 약하고 대기 중 질소산화물의 수명이 길어져 농도가 높아지는 경향이 있는 반면, 여름철에는 OH 라디칼과의 반응을 통한 NO₂ 제거가 활발해져 농도가 낮아지는 경향이 있다. 다만 실제 농도는 배출량과 기상조건 등에도 영향을 받는다. 따라서 서로 다른 계절의 농도를 비교하면 배출 활동의 변화와 계절적 대기화학 조건의 차이를 구분하기 어렵다. 이에 NO₂ 농도 변화를 살펴보기 위해서는 동일한 계절과 월을 기준으로 한 전년 동기 비교가 필요하다. [Seinfeld and Pandis (2016)](https://www.wiley.com/en-us/shop/general-chemistry/atmospheric-chemistry-and-physics-from-air-pollution-to-climate-change-3rd-edition-p-9781118947401). 이러한 특성을 고려할 때 NO₂는 모든 대기오염이나 인간활동을 포괄적으로 대표하는 지표라기보다, **교통·산업 등 연소 기반 활동에 수반되는 질소산화물 배출과 그에 따른 대기환경의 공간적 분포 및 변화를 살펴보는 데 적합한 지표라는 점에서 본 연구의 분석 대상으로 선정하였다.**
@@ -533,11 +535,62 @@ NO₂는 25개 자치구 중 24개 구에서 감소하였으며, 평균 변화�
 
 #### 연구 배경 참고문헌
 
-- Bauwens, M., Compernolle, S., Stavrakou, T., Müller, J.-F., van Gent, J., Eskes, H., et al. (2020). Impact of coronavirus outbreak on $\text{NO}_2$ pollution assessed using TROPOMI and OMI observations. Geophysical Research Letters, 47(11), e2020GL087978. [https://doi.org/10.1029/2020GL087978](https://doi.org/10.1029/2020GL087978).
-- Elvidge, C. D., Baugh, K., Zhizhin, M., Hsu, F. C., & Ghosh, T. (2017). VIIRS night-time lights. International Journal of Remote Sensing, 38(21), 5860–5879. [https://doi.org/10.1080/01431161.2017.1342050](https://doi.org/10.1080/01431161.2017.1342050)
-- 김민호. (2021). 코로나19 팬데믹에 따른 서울시 기초자치단체의 야간조도 변화. 한국지도학회지, 21(2), 105–116. [https://doi.org/10.16879/jkca.2021.21.2.105](https://doi.org/10.16879/jkca.2021.21.2.105).
-- Liu, Q., Sha, D., Liu, W., Houser, P., Zhang, L., Hou, R., et al. (2020). Spatiotemporal patterns of COVID-19 impact on human activities and environment in Mainland China using nighttime light and air quality data. Remote Sensing, 12(10), 1576. [https://doi.org/10.3390/rs12101576](https://doi.org/10.3390/rs12101576).
-- Seinfeld, J. H., & Pandis, S. N. (2016). Atmospheric Chemistry and Physics: From Air Pollution to Climate Change (3rd ed.).
-- Venter, Z. S., Aunan, K., Chowdhury, S., & Lelieveld, J. (2020). COVID-19 lockdowns cause global air pollution declines. Proceedings of the National Academy of Sciences, 117(32), 18984–18990. [https://doi.org/10.1073/pnas.2006853117](https://doi.org/10.1073/pnas.2006853117).
-- Qiming Zheng, Karen C. Seto, Yuyu Zhou, Shixue You, Qihao Weng. (2023). Nighttime light remote sensing for urban applications: Progress, challenges, and prospects. ISPRS Journal of Photogrammetry and Remote Sensing, 202, 125–141. [https://doi.org/10.1016/j.isprsjprs.2023.05.028](https://doi.org/10.1016/j.isprsjprs.2023.05.028).
-- Schwaab, J., Meier, R., Mussetti, G., Seneviratne, S., Bürgi, C., & Davin, E. L. (2021). The role of urban trees in reducing land surface temperatures in European cities. *Nature Communications, 12*, 6763. [https://doi.org/10.1038/s41467-021-26768-w](https://doi.org/10.1038/s41467-021-26768-w).
+- Bauwens, M., Compernolle, S., Stavrakou, T., Müller, J.-F., van Gent, J., Eskes, H., et al. (2020). Impact of coronavirus outbreak on $\text{NO}_2$ pollution assessed using TROPOMI and OMI observations. *Geophysical Research Letters, 47*(11), e2020GL087978. [https://doi.org/10.1029/2020GL087978](https://doi.org/10.1029/2020GL087978).
+
+- Kwak, K.-H., Han, B.-S., Park, K., Moon, S., Jin, H.-G., Park, S.-B., & Baik, J.-J. (2021). Inter- and intra-city comparisons of PM₂.₅ concentration changes under COVID-19 social distancing in seven major cities of South Korea. *Air Quality, Atmosphere & Health, 14*, 1155–1168. [https://doi.org/10.1007/s11869-021-01006-w](https://doi.org/10.1007/s11869-021-01006-w).
+
+- Park, I. S., Park, M. S., Kim, S. H., Jang, Y. W., Lee, J., Owen, J. S., et al. (2021). Meteorological characteristics during periods of greatly reduced PM₂.₅ concentrations in March 2020 in Seoul. *Aerosol and Air Quality Research, 21*, 200512. [https://doi.org/10.4209/AAQR.200512](https://doi.org/10.4209/AAQR.200512).
+
+- Fioletov, V., McLinden, C. A., Griffin, D., Krotkov, N., Liu, F., & Eskes, H. (2022). Quantifying urban, industrial, and background changes in $\text{NO}_2$ during the COVID-19 lockdown period based on TROPOMI satellite observations. *Atmospheric Chemistry and Physics, 22*, 4201–4236. [https://doi.org/10.5194/acp-22-4201-2022](https://doi.org/10.5194/acp-22-4201-2022).
+
+- Kerr, G. H., Goldberg, D. L., & Anenberg, S. C. (2021). COVID-19 pandemic reveals persistent disparities in nitrogen dioxide pollution. *Proceedings of the National Academy of Sciences, 118*(30), e2022409118. [https://doi.org/10.1073/pnas.2022409118](https://doi.org/10.1073/pnas.2022409118).
+
+- Cooper, M. J., Martin, R. V., Hammer, M. S., Levelt, P. F., Veefkind, P., Lamsal, L. N., et al. (2022). Global fine-scale changes in ambient $\text{NO}_2$ during COVID-19 lockdowns. *Nature, 601*, 380–387. [https://doi.org/10.1038/s41586-021-04229-0](https://doi.org/10.1038/s41586-021-04229-0).
+
+- Kovács, K. D. (2022). Nighttime light emissions explain the decline in $\text{NO}_2$ during a COVID-19-induced total lockdown in France. *Geographia Technica, 17*(1), 104–115. [https://doi.org/10.21163/GT_2022.171.08](https://doi.org/10.21163/GT_2022.171.08).
+
+- 김민호. (2021). 코로나바이러스감염증-19 대유행에 따른 서울특별시 자치구의 야간 인공조명 세기 변화. *한국지도학회지, 21*(2), 105–116. [https://doi.org/10.16879/jkca.2021.21.2.105](https://doi.org/10.16879/jkca.2021.21.2.105).
+
+- Thongrueang, W., Tsutsumida, N., & Nakaya, T. (2023). The impact of changes in anthropogenic activity caused by COVID-19 lockdown on reducing nitrogen dioxide levels in Thailand using nighttime light intensity. *Sustainability, 15*(5), 4296. [https://doi.org/10.3390/su15054296](https://doi.org/10.3390/su15054296).
+
+- Sangi, S., Falahatkar, S., & Gholamalifard, M. (2023). Spatiotemporal variation of nitrogen dioxide and nighttime light dataset of Iranian metropolises in the COVID-19 outbreak. *Journal of Environmental Informatics, 41*(2). [https://doi.org/10.3808/jei.202300488](https://doi.org/10.3808/jei.202300488).
+
+- Stokes, E. C., & Román, M. O. (2022). Tracking COVID-19 urban activity changes in the Middle East from nighttime lights. *Scientific Reports, 12*, 8096. [https://doi.org/10.1038/s41598-022-12211-7](https://doi.org/10.1038/s41598-022-12211-7).
+
+- Chakraborty, T., Stokes, E. C., & Alexander, S. (2025). Global urban activity changes from COVID-19 physical distancing restrictions. *Scientific Data, 12*, 98. [https://doi.org/10.1038/s41597-025-04398-x](https://doi.org/10.1038/s41597-025-04398-x).
+
+- Ma, T. (2018). Multi-level relationships between satellite-derived nighttime lighting signals and social media-derived human population dynamics. *Remote Sensing, 10*(7), 1128. [https://doi.org/10.3390/rs10071128](https://doi.org/10.3390/rs10071128).
+
+- Bennett, M. M., & Smith, L. C. (2017). Advances in using multitemporal night-time lights satellite imagery to detect, estimate, and monitor socioeconomic dynamics. *Remote Sensing of Environment, 192*, 176–197. [https://doi.org/10.1016/j.rse.2017.01.005](https://doi.org/10.1016/j.rse.2017.01.005).
+
+- Elvidge, C. D., Baugh, K., Zhizhin, M., Hsu, F.-C., & Ghosh, T. (2017). VIIRS night-time lights. *International Journal of Remote Sensing, 38*(21), 5860–5879. [https://doi.org/10.1080/01431161.2017.1342050](https://doi.org/10.1080/01431161.2017.1342050).
+
+- Zheng, Q., Seto, K. C., Zhou, Y., You, S., & Weng, Q. (2023). Nighttime light remote sensing for urban applications: Progress, challenges, and prospects. *ISPRS Journal of Photogrammetry and Remote Sensing, 202*, 125–141. [https://doi.org/10.1016/j.isprsjprs.2023.05.028](https://doi.org/10.1016/j.isprsjprs.2023.05.028).
+
+- Seinfeld, J. H., & Pandis, S. N. (2016). *Atmospheric Chemistry and Physics: From Air Pollution to Climate Change* (3rd ed.). Wiley. [https://www.wiley.com/en-us/shop/general-chemistry/atmospheric-chemistry-and-physics-from-air-pollution-to-climate-change-3rd-edition-p-9781118947401](https://www.wiley.com/en-us/shop/general-chemistry/atmospheric-chemistry-and-physics-from-air-pollution-to-climate-change-3rd-edition-p-9781118947401).
+
+- Salas, R., Perez-Villadoniga, M. J., Prieto-Rodriguez, J., & Russo, A. (2021). Were traffic restrictions in Madrid effective at reducing $\text{NO}_2$ levels? *Transportation Research Part D: Transport and Environment, 91*, 102689. [https://doi.org/10.1016/j.trd.2020.102689](https://doi.org/10.1016/j.trd.2020.102689).
+
+- Tong, C., Dai, Y., Cole, M., Elliott, R. J. R., Bartington, S. E., Liu, B., & Shi, Z. (2025). Further improvement in London’s air quality demands more than the Ultra Low Emission Zone policy. *npj Clean Air, 1*, 29. [https://doi.org/10.1038/s44407-025-00030-9](https://doi.org/10.1038/s44407-025-00030-9).
+
+#### 공공기관 및 행정자료
+
+- 서울특별시. (2020). 「'잠시 멈춤' 한 달, 통행량 감소세 유지 중…감소폭은 둔화」. 서울특별시 교통정보. [https://news.seoul.go.kr/traffic/archives/503057](https://news.seoul.go.kr/traffic/archives/503057).
+
+- 서울특별시. (발행연도 미상). 「계절관리제」. 서울특별시 정책 아카이브. [https://world.seoul.go.kr/seoul-policy-archive/seasonal-pm-management-system/](https://world.seoul.go.kr/seoul-policy-archive/seasonal-pm-management-system/).
+
+- 서울특별시. (발행연도 미상). 「서울시 용도지역 현황 통계」. 서울 열린데이터광장. [https://data.seoul.go.kr/dataList/OA-681/S/1/datasetView.do](https://data.seoul.go.kr/dataList/OA-681/S/1/datasetView.do).
+
+- World Health Organization. (2024, October 4). *Air pollution: Personal interventions and risk communication*. [https://www.who.int/news-room/questions-and-answers/item/air-pollution-personal-interventions-and-risk-communication](https://www.who.int/news-room/questions-and-answers/item/air-pollution-personal-interventions-and-risk-communication).
+
+- 강서구. (발행연도 미상). 「강서구 생활폐기물 관련 통계자료」. 강서구 통계연보 자료 재인용. [https://www.pcccr.go.kr/flexer/view/BOARD_ATTACH?storageNo=4354](https://www.pcccr.go.kr/flexer/view/BOARD_ATTACH?storageNo=4354).
+
+  #### 위성자료 및 공간정보 데이터
+
+  - Google Earth Engine. (발행연도 미상). *VIIRS Stray Light Corrected Nighttime Day/Night Band Composites Version 1*. Earth Engine Data Catalog. Dataset ID: `NOAA/VIIRS/DNB/MONTHLY_V1/VCMSLCFG`. [https://developers.google.com/earth-engine/datasets/catalog/NOAA_VIIRS_DNB_MONTHLY_V1_VCMSLCFG](https://developers.google.com/earth-engine/datasets/catalog/NOAA_VIIRS_DNB_MONTHLY_V1_VCMSLCFG).
+
+- Google Earth Engine. (발행연도 미상). *Sentinel-5P NRTI NO₂: Near Real-Time Nitrogen Dioxide*. Earth Engine Data Catalog. Dataset ID: `COPERNICUS/S5P/NRTI/L3_NO2`. [https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_NRTI_L3_NO2](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_NRTI_L3_NO2).
+
+- Google Earth Engine. (발행연도 미상). *MOD44W.006 Terra Land Water Mask Derived From MODIS and SRTM Yearly Global 250m*. Earth Engine Data Catalog. Dataset ID: `MODIS/006/MOD44W`. [https://developers.google.com/earth-engine/datasets/catalog/MODIS_006_MOD44W](https://developers.google.com/earth-engine/datasets/catalog/MODIS_006_MOD44W).
+
+- southkorea. (2015). *seoul-maps* [GitHub repository]. GitHub. [https://github.com/southkorea/seoul-maps](https://github.com/southkorea/seoul-maps).
