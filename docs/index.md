@@ -617,7 +617,7 @@ NO₂는 25개 자치구 중 24개 구에서 감소하였으며, 평균 변화�
 
 - Tong, C., Dai, Y., Cole, M., Elliott, R. J. R., Bartington, S. E., Liu, B., & Shi, Z. (2025). Further improvement in London’s air quality demands more than the Ultra Low Emission Zone policy. *npj Clean Air, 1*, 29. [https://doi.org/10.1038/s44407-025-00030-9](https://doi.org/10.1038/s44407-025-00030-9).
 
-- - Hwang, H., & Lee, J. Y. (2022). Impacts of COVID-19 on air quality through traffic reduction. *International Journal of Environmental Research and Public Health, 19*(3), 1718. [https://doi.org/10.3390/ijerph19031718](https://doi.org/10.3390/ijerph19031718).
+- Hwang, H., & Lee, J. Y. (2022). Impacts of COVID-19 on air quality through traffic reduction. *International Journal of Environmental Research and Public Health, 19*(3), 1718. [https://doi.org/10.3390/ijerph19031718](https://doi.org/10.3390/ijerph19031718).
 
 #### 공공기관 및 행정자료
 
