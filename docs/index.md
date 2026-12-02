@@ -655,10 +655,20 @@ NO₂는 25개 자치구 중 24개 구에서 감소하였으며, 평균 변화�
 
 - [기상 관측 자료](figures/end/OBS_ASOS_MNH_20261129235450.csv)
 
-  #### 전처리 및 분석 코드
+#### 전처리 및 분석 코드
 
 - [NO2 수집 및 전처 코드](/02_개인분석/NO2_사용자제공_코드원문.ipynb)
     
 - [NTL 수집 및 전처리 코드](/02_개인분석/서울25구_야간광량.ipynb)
 
 - [회귀분석 코드](figures/end/서울_야간광량_NO2_회귀분석_v6.ipynb)
+
+#### 보고서 참고자료
+
+- [샘플 보고서](https://wonk19.github.io/class2026_02_surveying2/)
+
+- [샘플 깃헙](https://github.com/wonk19/class2026_02_surveying2)
+
+- [보고서 템플릿](https://rlawkdgns3550-cmyk.github.io/surveying2_team03/report-template.html)
+
+- [섹션별 작성지침](https://github.com/rlawkdgns3550-cmyk/surveying2_team03/blob/main/05_%EB%B3%B4%EA%B3%A0%EC%84%9C%EC%96%91%EC%8B%9D/%EC%84%B9%EC%85%98%EB%B3%84_%EC%9E%91%EC%84%B1%EC%A7%80%EC%B9%A8.md)
