@@ -598,15 +598,21 @@ VIIRS 자료는 육지 마스크와 관측 품질 조건을 적용하여 수면 
 자료와 분석 결과를 확인할 수 있는 파일은 다음과 같다.
 
 - [VIIRS 야간광량 원자료(CSV)](figures/NTL원자료정리.csv)
+  
 - [Sentinel-5P NO₂ 원자료(CSV)](figures/NO2원자료정리.csv)
+  
 - [서울시 자치구 경계자료(ZIP)](figures/seoul_sigungu.zip)
+  
 - [LQ 산출자료(XLSX)](figures/LQ자료.xlsx)
+  
 - [기상 관측 자료(CSV)](figures/end/OBS_ASOS_MNH_20261129235450.csv)
 
 보고서에 사용된 전처리 및 분석 코드는 GitHub 저장소에서 확인할 수 있다.
 
 - [NO₂ 수집 및 전처리 코드](https://github.com/rlawkdgns3550-cmyk/surveying2_team03/blob/main/02_%EA%B0%9C%EC%9D%B8%EB%B6%84%EC%84%9D/NO2_%EC%82%AC%EC%9A%A9%EC%9E%90%EC%A0%9C%EA%B3%B5_%EC%BD%94%EB%93%9C%EC%9B%90%EB%AC%B8.ipynb)
+  
 - [NTL 수집 및 전처리 코드](https://github.com/rlawkdgns3550-cmyk/surveying2_team03/blob/main/02_%EA%B0%9C%EC%9D%B8%EB%B6%84%EC%84%9D/서울25구_야간광량.ipynb)
+  
 - [회귀분석 코드](https://github.com/rlawkdgns3550-cmyk/surveying2_team03/blob/main/docs/figures/end/서울_야간광량_NO2_회귀분석_v6.ipynb)
 
 위성자료의 수집 및 전처리에는 Google Earth Engine 인증이 필요하다. 분석을 재현하려면 원자료와 서울시 자치구 경계자료, LQ 산출자료를 함께 준비하고 보고서에 제시된 전처리 및 집계 기준을 적용해야 한다.
@@ -687,6 +693,19 @@ VIIRS 자료는 육지 마스크와 관측 품질 조건을 적용하여 수면 
 - [샘플 보고서](https://wonk19.github.io/class2026_02_surveying2/)
 
 - [샘플 깃헙](https://github.com/wonk19/class2026_02_surveying2)
+
+#### 조원별 기여
+
+- **김장훈: 전체 상관성 및 회귀분석** 
+
+- **박효빈: NTL 자료 수집 및 전처리** 
+  
+- **이종윤: NO₂ 자료 수집 및 전처리** 
+  
+- **진일화: 용도지역별 분석** 
+  
+- **김경준: 공간 경계 조건 분석**
+  
 
 - [보고서 템플릿](https://rlawkdgns3550-cmyk.github.io/surveying2_team03/report-template.html)
 
