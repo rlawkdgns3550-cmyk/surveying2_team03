@@ -694,6 +694,10 @@ VIIRS 자료는 육지 마스크와 관측 품질 조건을 적용하여 수면 
 
 - [샘플 깃헙](https://github.com/wonk19/class2026_02_surveying2)
 
+- [보고서 템플릿](https://rlawkdgns3550-cmyk.github.io/surveying2_team03/report-template.html)
+
+- [섹션별 작성지침](https://github.com/rlawkdgns3550-cmyk/surveying2_team03/blob/main/05_%EB%B3%B4%EA%B3%A0%EC%84%9C%EC%96%91%EC%8B%9D/%EC%84%B9%EC%85%98%EB%B3%84_%EC%9E%91%EC%84%B1%EC%A7%80%EC%B9%A8.md)
+
 #### 조원별 기여
 
 - **김장훈: 전체 상관성 및 회귀분석** 
@@ -705,8 +709,5 @@ VIIRS 자료는 육지 마스크와 관측 품질 조건을 적용하여 수면 
 - **진일화: 용도지역별 분석** 
   
 - **김경준: 공간 경계 조건 분석**
+
   
-
-- [보고서 템플릿](https://rlawkdgns3550-cmyk.github.io/surveying2_team03/report-template.html)
-
-- [섹션별 작성지침](https://github.com/rlawkdgns3550-cmyk/surveying2_team03/blob/main/05_%EB%B3%B4%EA%B3%A0%EC%84%9C%EC%96%91%EC%8B%9D/%EC%84%B9%EC%85%98%EB%B3%84_%EC%9E%91%EC%84%B1%EC%A7%80%EC%B9%A8.md)
