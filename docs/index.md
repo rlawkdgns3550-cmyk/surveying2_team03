@@ -577,7 +577,7 @@ NO₂는 25개 자치구 중 24개 구에서 감소하였으며, 평균 변화�
 
 #### 연구 배경 참고문헌
 
-- Bauwens, M., Compernolle, S., Stavrakou, T., Müller, J.-F., van Gent, J., Eskes, H., et al. (2020). Impact of coronavirus outbreak on $\text{NO}_2$ pollution assessed using TROPOMI and OMI observations. *Geophysical Research Letters, 47*(11), e2020GL087978. [https://doi.org/10.1029/2020GL087978](https://doi.org/10.1029/2020GL087978).
+- Bauwens, M., Compernolle, S., Stavrakou, T., Müller, J.-F., van Gent, J., Eskes, H., et al. (2020). Impact of coronavirus outbreak on NO₂ pollution assessed using TROPOMI and OMI observations. *Geophysical Research Letters, 47*(11), e2020GL087978. [https://doi.org/10.1029/2020GL087978](https://doi.org/10.1029/2020GL087978).
 
 - Goldberg, D. L., Anenberg, S. C., Griffin, D., McLinden, C. A., Lu, Z., & Streets, D. G. (2020). Disentangling the impact of the COVID-19 lockdowns on urban NO₂ from natural variability. *Geophysical Research Letters, 47*(17), e2020GL089269. [https://doi.org/10.1029/2020GL089269](https://doi.org/10.1029/2020GL089269).
 
@@ -585,13 +585,13 @@ NO₂는 25개 자치구 중 24개 구에서 감소하였으며, 평균 변화�
 
 - Park, I. S., Park, M. S., Kim, S. H., Jang, Y. W., Lee, J., Owen, J. S., et al. (2021). Meteorological characteristics during periods of greatly reduced PM₂.₅ concentrations in March 2020 in Seoul. *Aerosol and Air Quality Research, 21*, 200512. [https://doi.org/10.4209/AAQR.200512](https://doi.org/10.4209/AAQR.200512).
 
-- Fioletov, V., McLinden, C. A., Griffin, D., Krotkov, N., Liu, F., & Eskes, H. (2022). Quantifying urban, industrial, and background changes in $\text{NO}_2$ during the COVID-19 lockdown period based on TROPOMI satellite observations. *Atmospheric Chemistry and Physics, 22*, 4201–4236. [https://doi.org/10.5194/acp-22-4201-2022](https://doi.org/10.5194/acp-22-4201-2022).
+- Fioletov, V., McLinden, C. A., Griffin, D., Krotkov, N., Liu, F., & Eskes, H. (2022). Quantifying urban, industrial, and background changes in NO₂ during the COVID-19 lockdown period based on TROPOMI satellite observations. *Atmospheric Chemistry and Physics, 22*, 4201–4236. [https://doi.org/10.5194/acp-22-4201-2022](https://doi.org/10.5194/acp-22-4201-2022).
 
 - Kerr, G. H., Goldberg, D. L., & Anenberg, S. C. (2021). COVID-19 pandemic reveals persistent disparities in nitrogen dioxide pollution. *Proceedings of the National Academy of Sciences, 118*(30), e2022409118. [https://doi.org/10.1073/pnas.2022409118](https://doi.org/10.1073/pnas.2022409118).
 
-- Cooper, M. J., Martin, R. V., Hammer, M. S., Levelt, P. F., Veefkind, P., Lamsal, L. N., et al. (2022). Global fine-scale changes in ambient $\text{NO}_2$ during COVID-19 lockdowns. *Nature, 601*, 380–387. [https://doi.org/10.1038/s41586-021-04229-0](https://doi.org/10.1038/s41586-021-04229-0).
+- Cooper, M. J., Martin, R. V., Hammer, M. S., Levelt, P. F., Veefkind, P., Lamsal, L. N., et al. (2022). Global fine-scale changes in ambient NO₂ during COVID-19 lockdowns. *Nature, 601*, 380–387. [https://doi.org/10.1038/s41586-021-04229-0](https://doi.org/10.1038/s41586-021-04229-0).
 
-- Kovács, K. D. (2022). Nighttime light emissions explain the decline in $\text{NO}_2$ during a COVID-19-induced total lockdown in France. *Geographia Technica, 17*(1), 104–115. [https://doi.org/10.21163/GT_2022.171.08](https://doi.org/10.21163/GT_2022.171.08).
+- Kovács, K. D. (2022). Nighttime light emissions explain the decline in NO₂ during a COVID-19-induced total lockdown in France. *Geographia Technica, 17*(1), 104–115. [https://doi.org/10.21163/GT_2022.171.08](https://doi.org/10.21163/GT_2022.171.08).
 
 - 김민호. (2021). 코로나바이러스감염증-19 대유행에 따른 서울특별시 자치구의 야간 인공조명 세기 변화. *한국지도학회지, 21*(2), 105–116. [https://doi.org/10.16879/jkca.2021.21.2.105](https://doi.org/10.16879/jkca.2021.21.2.105).
 
@@ -613,7 +613,7 @@ NO₂는 25개 자치구 중 24개 구에서 감소하였으며, 평균 변화�
 
 - Seinfeld, J. H., & Pandis, S. N. (2016). *Atmospheric Chemistry and Physics: From Air Pollution to Climate Change* (3rd ed.). Wiley. [https://www.wiley.com/en-us/shop/general-chemistry/atmospheric-chemistry-and-physics-from-air-pollution-to-climate-change-3rd-edition-p-9781118947401](https://www.wiley.com/en-us/shop/general-chemistry/atmospheric-chemistry-and-physics-from-air-pollution-to-climate-change-3rd-edition-p-9781118947401).
 
-- Salas, R., Perez-Villadoniga, M. J., Prieto-Rodriguez, J., & Russo, A. (2021). Were traffic restrictions in Madrid effective at reducing $\text{NO}_2$ levels? *Transportation Research Part D: Transport and Environment, 91*, 102689. [https://doi.org/10.1016/j.trd.2020.102689](https://doi.org/10.1016/j.trd.2020.102689).
+- Salas, R., Perez-Villadoniga, M. J., Prieto-Rodriguez, J., & Russo, A. (2021). Were traffic restrictions in Madrid effective at reducing NO₂ levels? *Transportation Research Part D: Transport and Environment, 91*, 102689. [https://doi.org/10.1016/j.trd.2020.102689](https://doi.org/10.1016/j.trd.2020.102689).
 
 - Tong, C., Dai, Y., Cole, M., Elliott, R. J. R., Bartington, S. E., Liu, B., & Shi, Z. (2025). Further improvement in London’s air quality demands more than the Ultra Low Emission Zone policy. *npj Clean Air, 1*, 29. [https://doi.org/10.1038/s44407-025-00030-9](https://doi.org/10.1038/s44407-025-00030-9).
 
