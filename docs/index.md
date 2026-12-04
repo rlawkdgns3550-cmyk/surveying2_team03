@@ -591,6 +591,18 @@ NO₂는 25개 자치구 중 24개 구에서 감소하였으며, 평균 변화�
 
 #### 직접 실행하기
 
+VIIRS 자료는 육지 마스크와 관측 품질 조건을 적용하여 수면 및 관측 신뢰도가 낮은 픽셀의 영향을 줄였다. Sentinel-5P NO₂ 자료 역시 품질 조건을 적용한 유효 픽셀을 대상으로 자치구별 평균을 산출하였다. 다만 NO₂ 기둥농도는 대기 중 대류권에 분포하는 NO₂의 수직 기둥량으로, 지표면 농도나 실제 배출량과 동일한 값은 아니다.
+
+또한 일부 자치구 쌍에서 NO₂ 월별 자료가 동일하게 나타나는 현상을 확인하였다. 이는 자치구별 공간 집계 및 자료 결합 과정의 추가 검증이 필요한 사항으로, 원인이 확인되기 전까지 해당 자료를 이용한 상관분석과 회귀분석의 통계적 유의성은 잠정적으로 해석해야 한다.
+
+자료와 분석 결과를 확인할 수 있는 파일은 다음과 같다.
+
+[VIIRS 야간광량 원자료(CSV)](figures/NTL원자료정리.csv)
+[Sentinel-5P NO₂ 원자료(CSV)](figures/NO2원자료정리.csv)
+[서울시 자치구 경계자료(ZIP)](figures/seoul_sigungu.zip)
+[LQ 산출자료(XLSX)](figures/LQ자료.xlsx)
+[기상 관측 자료(CSV)](figures/end/OBS_ASOS_MNH_20261129235450.csv)
+
 보고서에 사용된 전처리 및 분석 코드는 GitHub 저장소에서 확인할 수 있다.
 
 - [NO₂ 수집 및 전처리 코드](https://github.com/rlawkdgns3550-cmyk/surveying2_team03/blob/main/02_%EA%B0%9C%EC%9D%B8%EB%B6%84%EC%84%9D/NO2_%EC%82%AC%EC%9A%A9%EC%9E%90%EC%A0%9C%EA%B3%B5_%EC%BD%94%EB%93%9C%EC%9B%90%EB%AC%B8.ipynb)
@@ -669,26 +681,6 @@ NO₂는 25개 자치구 중 24개 구에서 감소하였으며, 평균 변화�
 - Google Earth Engine. (2015). *MOD44W.006 Terra Land Water Mask Derived From MODIS and SRTM Yearly Global 250m*. Earth Engine Data Catalog. Dataset ID: `MODIS/006/MOD44W`. [https://developers.google.com/earth-engine/datasets/catalog/MODIS_006_MOD44W](https://developers.google.com/earth-engine/datasets/catalog/MODIS_006_MOD44W).
 
 - southkorea. (2015). *seoul-maps* [GitHub repository]. GitHub. [https://github.com/southkorea/seoul-maps](https://github.com/southkorea/seoul-maps).
-
-#### 원자료 및 분석 입력자료
-
-- [VIIRS 야간광량 원자료](figures/NTL원자료정리.csv)
-
-- [Sentinel-5P NO₂ 원자료](figures/NO2원자료정리.csv)
-
-- [서울시 자치구 경계자료](figures/seoul_sigungu.zip)
-
-- [LQ 산출자료](figures/LQ자료.xlsx)
-
-- [기상 관측 자료](figures/end/OBS_ASOS_MNH_20261129235450.csv)
-
-#### 전처리 및 분석 코드
-
-- [NO2 수집 및 전처 코드](/02_개인분석/NO2_사용자제공_코드원문.ipynb)
-    
-- [NTL 수집 및 전처리 코드](/02_개인분석/서울25구_야간광량.ipynb)
-
-- [회귀분석 코드](figures/end/서울_야간광량_NO2_회귀분석_v6.ipynb)
 
 #### 보고서 참고자료
 
