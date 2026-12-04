@@ -618,6 +618,7 @@ VIIRS 자료는 육지 마스크와 관측 품질 조건을 적용하여 수면 
 위성자료의 수집 및 전처리에는 Google Earth Engine 인증이 필요하다. 분석을 재현하려면 원자료와 서울시 자치구 경계자료, LQ 산출자료를 함께 준비하고 보고서에 제시된 전처리 및 집계 기준을 적용해야 한다.
 
 - [GitHub 연구 저장소](https://github.com/rlawkdgns3550-cmyk/surveying2_team03)
+
 - [웹 보고서](https://rlawkdgns3550-cmyk.github.io/surveying2_team03/)
 
 #### 연구 배경 참고문헌
